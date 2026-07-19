@@ -99,6 +99,17 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2
 .hero-blomst-1{top:5%;left:3%;transform:rotate(-14deg)}
 .hero-blomst-2{top:7%;right:4%;transform:rotate(16deg) scaleX(-1)}
 @media (max-width:640px){.hero-blomst{width:66px}}
+
+/* ── Blomster-accenter (samme hvide frangipani flere steder) ─ */
+.blomst-accent{position:absolute;height:auto;opacity:.9;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15));pointer-events:none}
+.blomst-sh-1{width:72px;top:10%;left:4%;transform:rotate(-12deg)}
+.blomst-sh-2{width:72px;top:12%;right:5%;transform:rotate(14deg) scaleX(-1)}
+.blomst-bb-1{width:96px;top:8%;left:5%;transform:rotate(-10deg)}
+.blomst-bb-2{width:96px;bottom:8%;right:6%;transform:rotate(12deg) scaleX(-1)}
+@media (max-width:640px){
+  .blomst-sh-1,.blomst-sh-2{width:42px}
+  .blomst-bb-1,.blomst-bb-2{width:52px}
+}
 .hero .eyebrow{font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:#fff;font-weight:700;margin-bottom:22px;text-shadow:0 2px 6px rgba(0,0,0,.2)}
 .hero h1{color:var(--creme);font-size:clamp(32px,5vw,52px);font-weight:500;text-shadow:0 2px 10px rgba(0,0,0,.2)}
 .hero p.lead{margin:22px auto 0;max-width:42ch;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.18)}

@@ -1,4 +1,6 @@
 <div class="side-hoved">
+  {{ partial "blomst.html" (dict "klasse" "blomst-sh-1") }}
+  {{ partial "blomst.html" (dict "klasse" "blomst-sh-2") }}
   <div class="wrap">
     <p class="eyebrow">{{ .page.Params.eyebrow | default "Mun Wellness Massage" }}</p>
     <h1>{{ .page.Title }}</h1>

@@ -2,7 +2,7 @@
 
 <section class="hero">
   {{ with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
-  {{ with resources.Get "billeder/blomst-orkide.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
+  {{ with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
   <div class="wrap">
     {{ with resources.Get "billeder/logo.png" }}<img class="hero-logo" src="{{ .RelPermalink }}" alt="Mun Wellness Massage">{{ end }}
     <p class="eyebrow">Mun Wellness Massage</p>
@@ -62,6 +62,8 @@
 </section>
 
 <section class="book-baand" id="kontakt">
+  {{ partial "blomst.html" (dict "klasse" "blomst-bb-1") }}
+  {{ partial "blomst.html" (dict "klasse" "blomst-bb-2") }}
   <div class="wrap">
     <p class="eyebrow">Kontakt</p>
     <h2>Klar til din tid?</h2>

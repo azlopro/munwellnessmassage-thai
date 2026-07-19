@@ -1,0 +1,4 @@
+{{- /* Dekorativt blomster-accent (ægte foto, samme hvide frangipani alle steder). Param: klasse */ -}}
+{{- with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}
+<img class="blomst-accent {{ $.klasse }}" src="{{ .RelPermalink }}" alt="" loading="lazy">
+{{ end }}{{ end -}}
