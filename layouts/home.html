@@ -28,19 +28,22 @@
   </div>
 </section>
 
-<section class="split-baand">
-  <div class="split-halvdel t-blaa">
-    <span class="citat-tegn" aria-hidden="true">»</span>
-    <blockquote>Vores fokus er at lindre spændinger, forbedre velvære og give dig en rolig pause fra hverdagen.</blockquote>
-  </div>
-  <div class="split-halvdel t-guld">
-    <h2 class="eyebrow">Book en tid</h2>
-    {{ if site.Params.telefon }}
-    <a class="tel-stor" href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>
-    {{ else }}
-    <a class="tel-stor" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Se kontakt</a>
-    {{ end }}
-    <p class="split-note">Ring, eller send en sms.</p>
+<section class="citat-baand">
+  <div class="wrap citat-indhold">
+    <div class="citat-del">
+      <span class="citat-tegn" aria-hidden="true">»</span>
+      <blockquote>Vores fokus er at lindre spændinger, forbedre velvære og give dig en rolig pause fra hverdagen.</blockquote>
+    </div>
+    <div class="citat-skille" aria-hidden="true"></div>
+    <div class="cta-del">
+      <p class="eyebrow">Book en tid</p>
+      {{ if site.Params.telefon }}
+      <a class="tel-stor" href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>
+      {{ else }}
+      <a class="tel-stor" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Se kontakt</a>
+      {{ end }}
+      <p class="split-note">Ring, eller send en sms.</p>
+    </div>
   </div>
 </section>
 
