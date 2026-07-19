@@ -1,0 +1,8 @@
+<div class="side-hoved">
+  <div class="wrap">
+    <p class="eyebrow">{{ .page.Params.eyebrow | default "Mun Wellness Massage" }}</p>
+    <h1>{{ .page.Title }}</h1>
+    {{ with .page.Params.manchet }}<p class="manchet">{{ . }}</p>{{ end }}
+  </div>
+  {{ partial "boelge.html" (dict "farve" (.farve | default "var(--papir)") "pos" "bund") }}
+</div>

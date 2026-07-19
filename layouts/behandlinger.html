@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "side-hoved.html" (dict "page" . "farve" "var(--creme)") }}
+
+<section class="sektion-baggrund">
+  <div class="wrap">
+    <div class="sektion-intro intro-prosa">{{ .Content }}</div>
+    {{ partial "menukort.html" . }}
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,75 @@
+{{ define "main" }}
+
+<section class="hero">
+  {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}
+  {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}
+  <div class="wrap">
+    {{ with resources.Get "billeder/ornament-guld.svg" }}<img class="hero-ornament" src="{{ .RelPermalink }}" alt="">{{ end }}
+    <p class="script-navn">Mun wellness</p>
+    <p class="eyebrow">Thai massage · Horsens</p>
+    <h1>Find hjem til <em>roen.</em></h1>
+    <p class="lead">Traditionel thaimassage og velvære på Sønderbrogade, midt i byen.</p>
+    <div class="knapper">
+      {{ if site.Params.telefon }}
+      <a class="btn" href="tel:{{ site.Params.telefonLink }}">Ring {{ site.Params.telefon }}</a>
+      {{ else }}
+      <a class="btn" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Book en tid</a>
+      {{ end }}
+      <a class="btn sekundaer" href="{{ (site.GetPage "/behandlinger").RelPermalink }}">Se behandlinger</a>
+    </div>
+  </div>
+  {{ partial "boelge.html" (dict "farve" "var(--creme)" "pos" "bund") }}
+</section>
+
+<section class="sektion-baggrund">
+  <div class="wrap">
+    <h2 class="sektion-titel">Behandlinger</h2>
+    <p class="sektion-intro">{{ site.Data.behandlinger.kerne }}</p>
+    {{ partial "menukort.html" . }}
+  </div>
+</section>
+
+<section class="split-baand">
+  <div class="split-halvdel t-blaa">
+    <span class="citat-tegn" aria-hidden="true">»</span>
+    <blockquote>Vores fokus er at lindre spændinger, forbedre velvære og give dig en rolig pause fra hverdagen.</blockquote>
+  </div>
+  <div class="split-halvdel t-guld">
+    <h2 class="eyebrow">Book en tid</h2>
+    {{ if site.Params.telefon }}
+    <a class="tel-stor" href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>
+    {{ else }}
+    <a class="tel-stor" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Se kontakt</a>
+    {{ end }}
+    <p class="split-note">Ring, eller send en sms.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="billed-tekst">
+      {{ partial "billede.html" (dict "src" "hero.jpg" "alt" "Stille rum til massage og velvære" "sizes" "(max-width: 820px) 100vw, 50vw") }}
+      <div class="tekst">
+        <h2 class="sektion-titel">Lille, hyggelig thaimassage i Horsens</h2>
+        <p>Mun Wellness Massage åbnede i {{ site.Params.etableret }} og holder til på {{ site.Params.adresse }} i Horsens.</p>
+        <p>Her er der tid til dig selv, uden hastværk.</p>
+        <p><a href="{{ (site.GetPage "/om-os").RelPermalink }}">Læs mere →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="book-baand" id="kontakt">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h2>Klar til din tid?</h2>
+    {{ if site.Params.telefon }}
+    <a class="tel-stor" href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>
+    {{ else }}
+    <span class="mangler">Telefonnummer tilføjes</span>
+    {{ end }}
+    <p>{{ site.Params.adresse }} · {{ site.Params.postnrBy }}{{ if site.Params.email }}<br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ end }}</p>
+  </div>
+</section>
+
+{{ end }}

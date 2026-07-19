@@ -1,0 +1,237 @@
+/* ══════════════════════════════════════════
+   Mun Wellness Massage — main.css ("Thai mode"-variant)
+   Koncept: fuld gengivelse af hendes eget skiltemateriale —
+   solnedgangs-gradient (magenta → orange → guld), guld temple-
+   ornamentik, hvide blomster, script-logotype. Ikke en dæmpet
+   fortolkning; går "all in" på farverne fra dørskiltet og kortet.
+   Skrift: Alex Brush (script/logotype) · Playfair Display
+   (overskrifter) · Inter (brødtekst)
+   ══════════════════════════════════════════ */
+
+@font-face{
+  font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;
+  src:url('/fonts/inter-var.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Playfair';font-style:normal;font-weight:500;font-display:swap;
+  src:url('/fonts/playfair-normal.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Playfair';font-style:italic;font-weight:500;font-display:swap;
+  src:url('/fonts/playfair-italic.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Alex Brush';font-style:normal;font-weight:400;font-display:swap;
+  src:url('/fonts/alexbrush.woff2') format('woff2');
+}
+
+:root{
+  --magenta:#A81F63;
+  --magenta-dyb:#6B1345;
+  --magenta-lys:#E0498E;
+  --magenta-glas:rgba(255,255,255,.06);
+  --oranje:#F2994A;
+  --blaa:#202F72;
+  --blaa-lys:#374A94;
+  --guld:#E0A82E;
+  --guld-lys:#F2C230;
+  --creme:#F8F3E7;
+  --papir:#FCFAF4;
+  --terra:#C97B5A;
+  --tekst:#241820;
+  --dis:#6B5F68;
+  --linje:#E8DBCE;
+  --maxw:1140px;
+  --solnedgang:linear-gradient(135deg,var(--magenta) 0%,var(--magenta-lys) 32%,var(--oranje) 66%,var(--guld-lys) 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--papir);
+  color:var(--tekst);
+  line-height:1.7;
+  font-size:18px;
+}
+h1,h2,h3{font-family:'Playfair',Georgia,serif;font-weight:500;line-height:1.12;color:var(--magenta);text-wrap:balance}
+h1 em,h2 em,.hero h1 em{font-style:italic;color:var(--guld)}
+a{color:var(--blaa);transition:color .2s ease}
+a:hover{color:var(--magenta)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--guld);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto}
+picture{display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--magenta);color:var(--creme);padding:10px 18px;z-index:100;font-weight:700}
+.skip:focus{left:0}
+
+/* ── Top-linje ─────────────────────────────── */
+.topline{background:var(--magenta-dyb);color:var(--creme);font-size:14px;letter-spacing:.03em}
+.topline .wrap{display:flex;justify-content:space-between;gap:6px 16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+@media (max-width:600px){.topline .wrap{justify-content:center;text-align:center}}
+.topline a{color:var(--creme);text-decoration:none;font-weight:600}
+.topline a:hover{color:var(--guld-lys)}
+.mangler{color:var(--terra);font-style:italic;opacity:.9}
+.mangler::before{content:"⚠ "}
+
+/* ── Header ────────────────────────────────── */
+header{position:sticky;top:0;z-index:50;background:var(--magenta);border-bottom:1px solid rgba(201,162,75,.35)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;max-width:var(--maxw);margin:0 auto;gap:16px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo .badge{height:50px;width:auto;flex-shrink:0}
+.navlinks{display:flex;gap:32px;list-style:none;align-items:center}
+.navlinks a{text-decoration:none;color:var(--creme);font-size:16px;font-weight:500;transition:color .2s ease}
+.navlinks a:hover{color:var(--guld-lys)}
+.navlinks a.aktiv{color:var(--guld-lys);font-weight:700;border-bottom:2px solid var(--guld);padding-bottom:2px}
+.nav-cta{background:var(--guld);color:var(--magenta)!important;padding:10px 22px;border-radius:100px;font-weight:700;transition:background-color .2s ease}
+.nav-cta:hover{background:var(--guld-lys)}
+.nav-cta.aktiv{border-bottom:none;background:var(--guld-lys)}
+.burger{position:relative;z-index:41;display:none;background:none;border:1px solid var(--creme);border-radius:100px;padding:10px 14px;font-size:18px;line-height:1;cursor:pointer;color:var(--creme);width:40px;height:40px;align-items:center;justify-content:center;transition:background-color .2s ease,color .2s ease}
+.burger[aria-expanded="true"]{background:var(--guld);border-color:var(--guld);color:var(--magenta)}
+
+/* ── Hero: solnedgangs-gradient ligesom skiltet ─ */
+.hero{position:relative;background:var(--solnedgang);color:var(--creme);overflow:hidden;padding:120px 0 150px;text-align:center}
+.hero .wrap{position:relative;z-index:1;max-width:660px;margin:0 auto}
+.hero-ornament{width:min(220px,50vw);height:auto;display:block;margin:0 auto 10px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.2))}
+.script-navn{font-family:'Alex Brush',cursive;font-size:clamp(52px,10vw,100px);line-height:1;color:#fff;margin:0 0 6px;text-shadow:1px 3px 8px rgba(0,0,0,.22)}
+.hero-blomst{position:absolute;width:120px;height:auto;opacity:.92;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15))}
+.hero-blomst-1{top:5%;left:3%;transform:rotate(-14deg)}
+.hero-blomst-2{top:7%;right:4%;transform:rotate(16deg) scaleX(-1)}
+@media (max-width:640px){.hero-blomst{width:66px}}
+.hero .eyebrow{font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:#fff;font-weight:700;margin-bottom:22px;text-shadow:0 2px 6px rgba(0,0,0,.2)}
+.hero h1{color:var(--creme);font-size:clamp(32px,5vw,52px);font-weight:500;text-shadow:0 2px 10px rgba(0,0,0,.2)}
+.hero p.lead{margin:22px auto 0;max-width:42ch;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.18)}
+.hero .knapper{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+@media (max-width:760px){
+  .hero{padding:100px 0 120px}
+}
+.btn{display:inline-block;background:var(--guld);color:var(--magenta);padding:16px 34px;font-weight:700;text-decoration:none;border-radius:100px;border:1.5px solid var(--guld);letter-spacing:.02em;transition:background-color .2s ease,border-color .2s ease}
+.btn:hover{background:var(--guld-lys);border-color:var(--guld-lys)}
+.btn.sekundaer{background:transparent;color:var(--creme);border:1.5px solid rgba(248,243,231,.5)}
+.btn.sekundaer:hover{border-color:var(--guld-lys);background:rgba(201,162,75,.18)}
+.btn.btn-kontur{background:transparent;color:var(--magenta);border-color:var(--guld)}
+.btn.btn-kontur:hover{background:var(--guld);color:var(--magenta)}
+
+/* ── Side-hoved (undersider) ───────────────── */
+.side-hoved{position:relative;background:var(--solnedgang);color:var(--creme);padding:64px 0 54px;text-align:center}
+.side-hoved .eyebrow{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#fff;font-weight:700;margin-bottom:16px;text-shadow:0 2px 6px rgba(0,0,0,.2)}
+.side-hoved h1{color:var(--creme);font-size:clamp(32px,4.6vw,50px);text-shadow:0 2px 10px rgba(0,0,0,.2)}
+.side-hoved .manchet{margin:16px auto 0;max-width:56ch;font-size:19px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.18)}
+
+/* ── Generisk sektion ──────────────────────── */
+section{padding:88px 0}
+.sektion-baggrund{background:var(--creme)}
+h2.sektion-titel{font-size:clamp(28px,3.6vw,40px);margin-bottom:16px;text-align:center}
+.sektion-intro{max-width:60ch;margin:0 auto 48px;text-align:center;color:var(--dis);font-size:18px;text-wrap:balance}
+.intro-prosa p{margin:0 0 12px}
+.intro-prosa p:last-child{margin-bottom:0}
+
+/* ── Behandlinger (rigtigt spa-menukort) ────── */
+.menu-liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:52px 76px;max-width:960px;margin:0 auto}
+.menu-punkt{text-align:left}
+.menu-punkt h3{font-size:23px;margin-bottom:14px;text-align:left}
+.menu-punkt h3::after{content:"";display:block;width:38px;height:2px;background:var(--guld);margin-top:10px}
+.menu-punkt p{color:var(--dis);max-width:46ch;margin:0}
+.menu-punkt .priser{list-style:none;margin-top:18px;font-size:16px;color:var(--dis)}
+.menu-punkt .priser li{display:flex;align-items:baseline;gap:10px;margin-top:8px}
+.menu-punkt .priser .udfyld{flex:1;border-bottom:2px dotted rgba(168,31,99,.25);transform:translateY(-4px)}
+.menu-punkt .priser .pris{color:var(--magenta);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ── Organisk bølge-skillelinje ─────────────── */
+.boelge{position:absolute;left:0;right:0;line-height:0;pointer-events:none;z-index:2}
+.boelge svg{display:block;width:100%;height:44px}
+.boelge-bund{bottom:0}
+.boelge-top{top:-43px;transform:scaleY(-1)}
+
+/* ── Split-bånd (to halvdele med indre ramme) ─ */
+.split-baand{display:grid;grid-template-columns:1fr 1fr;padding:0}
+.split-halvdel{position:relative;padding:96px 56px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:340px}
+.split-halvdel::before{content:"";position:absolute;inset:18px;border:1px solid;pointer-events:none}
+.split-halvdel.t-blaa{background:var(--blaa);color:var(--creme)}
+.split-halvdel.t-blaa::before{border-color:rgba(201,162,75,.45)}
+.split-halvdel.t-guld{background:var(--guld);color:var(--magenta)}
+.split-halvdel.t-guld::before{border-color:rgba(168,31,99,.3)}
+.citat-tegn{font-family:'Playfair',serif;font-size:80px;line-height:.7;color:var(--guld-lys);display:block;margin-bottom:18px}
+.split-halvdel blockquote{font-family:'Playfair',serif;font-style:italic;font-size:clamp(22px,2.4vw,28px);line-height:1.45;max-width:26ch;color:rgba(248,243,231,.96)}
+.split-halvdel .eyebrow{font-family:'Inter',system-ui,sans-serif;font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--magenta);margin-bottom:16px}
+.split-note{margin-top:16px;font-size:15px;color:rgba(168,31,99,.75);max-width:32ch}
+.tel-stor{font-family:'Playfair',serif;font-size:clamp(36px,4.4vw,50px);font-weight:500;text-decoration:none;color:inherit}
+.split-halvdel.t-guld .tel-stor:hover{color:var(--creme)}
+@media (max-width:820px){.split-baand{grid-template-columns:1fr}}
+
+/* ── Book-bånd (mørk kontaktafslutning) ─────── */
+.book-baand{position:relative;background:var(--solnedgang);color:var(--creme);padding:96px 0;text-align:center}
+.book-baand .eyebrow{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:#fff;font-weight:700;margin-bottom:20px;text-shadow:0 2px 6px rgba(0,0,0,.2)}
+.book-baand h2{color:var(--creme);font-size:clamp(28px,3.4vw,38px);margin-bottom:28px;text-shadow:0 2px 10px rgba(0,0,0,.2)}
+.book-baand .tel-stor{display:block;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.book-baand .tel-stor:hover{color:var(--creme)}
+.book-baand p{margin-top:22px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.15)}
+.book-baand p a{color:var(--creme);font-weight:700}
+
+/* ── Om/billed-tekst ───────────────────────── */
+.billed-tekst{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.billed-tekst picture{border-radius:24px;overflow:hidden}
+.billed-tekst picture img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.billed-tekst .tekst h2{text-align:left;margin-bottom:18px}
+.billed-tekst .tekst p{color:var(--dis)}
+.billed-tekst .tekst p+p{margin-top:14px}
+@media (max-width:860px){.billed-tekst{grid-template-columns:1fr}}
+
+/* ── Ring-band (CTA) ───────────────────────── */
+.ring-band{position:relative;background:var(--guld);color:var(--magenta);padding:56px 0;text-align:center}
+.ring-band h2{font-size:30px;color:var(--magenta)}
+.ring-band p{margin-top:8px;max-width:50ch;margin-left:auto;margin-right:auto}
+.ring-band .knapper{margin-top:28px;display:flex;justify-content:center}
+.ring-band .btn{background:var(--magenta);color:var(--creme);border-color:var(--magenta)}
+.ring-band .btn:hover{background:var(--magenta-lys);border-color:var(--magenta-lys)}
+
+/* ── Prosa ─────────────────────────────────── */
+.prosa{max-width:68ch;margin:0 auto}
+.prosa h2{font-size:28px;margin:40px 0 16px;text-align:left}
+.prosa h2:first-child{margin-top:0}
+.prosa p{margin-bottom:16px;color:var(--dis)}
+.prosa ul{margin:0 0 16px 20px;color:var(--dis)}
+.prosa li{margin-bottom:6px}
+.prosa strong{color:var(--magenta)}
+.prosa blockquote{font-family:'Playfair',serif;font-style:italic;font-size:21px;line-height:1.5;color:var(--magenta);border-left:3px solid var(--guld);padding-left:22px;margin:28px 0}
+.prosa blockquote p{color:var(--magenta);margin-bottom:8px}
+.prosa blockquote cite{display:block;font-family:'Inter',sans-serif;font-style:normal;font-size:14px;color:var(--dis)}
+
+/* ── Kontaktside ───────────────────────────── */
+.kontakt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 44px;margin-top:8px;text-align:left}
+.kontakt-info h3{font-size:24px;margin-bottom:16px}
+.kontakt-info h3::after{content:"";display:block;width:38px;height:2px;background:var(--guld);margin-top:10px}
+.kontakt-info .kort-knap{margin-top:24px}
+.kontakt-info .tel{display:inline-block;font-family:'Playfair',serif;font-size:38px;font-weight:500;color:var(--blaa);text-decoration:none;margin-bottom:20px}
+.kontakt-info .tel:hover{color:var(--magenta)}
+.kontakt-info p{margin-bottom:10px;color:var(--dis)}
+.kontakt-info p a{color:var(--blaa);font-weight:700}
+.kontakt-info .stille{font-size:14px;color:var(--dis);margin-top:24px}
+@media (max-width:820px){.kontakt-grid{grid-template-columns:1fr}}
+
+/* ── Footer ────────────────────────────────── */
+footer{background:var(--magenta-dyb);color:#CBB3C4;padding:64px 0 30px;font-size:15px;border-top:1px solid rgba(201,162,75,.3)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+footer h4{color:var(--guld-lys);font-family:'Playfair',serif;font-size:17px;font-weight:500;margin-bottom:16px}
+footer a{color:#CBB3C4;text-decoration:none;transition:color .2s ease}
+footer a:hover{color:var(--guld-lys)}
+footer p{margin-bottom:10px}
+footer .badge{height:46px;width:auto;margin-bottom:16px}
+.footer-bund{grid-column:1/-1;border-top:1px solid rgba(203,179,196,.25);margin-top:36px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#9D7F94}
+.footer-bund a{color:#9D7F94}
+@media (max-width:820px){footer .wrap{grid-template-columns:1fr}}
+
+/* ── Mobil-menu ────────────────────────────── */
+@media (max-width:860px){
+  .burger{display:flex}
+  .navlinks{position:fixed;top:0;right:0;height:100vh;width:min(320px,86vw);background:var(--magenta-dyb);flex-direction:column;align-items:flex-start;padding:100px 28px 28px;gap:26px;transform:translateX(100%);transition:transform .25s ease;z-index:40}
+  .navlinks.open{transform:translateX(0)}
+  .navlinks a{color:var(--creme);font-size:19px}
+  .navlinks a:hover{color:var(--guld-lys)}
+  .navlinks a.aktiv{border-bottom-color:var(--guld)}
+  .nav-cta{width:100%;text-align:center}
+}

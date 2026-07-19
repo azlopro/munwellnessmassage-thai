@@ -1,0 +1,38 @@
+kerne: "Traditionel thaimassage i rolige rammer, midt i Horsens."
+liste:
+  - titel: Traditionel thaimassage
+    beskrivelse: Klassisk thaimassage, hvor tryk, stræk og massage kombineres, så kroppen løsnes og spændinger slippes.
+    priser:
+      - varighed: "30 minutter"
+        pris: "300 kr"
+      - varighed: "55 minutter"
+        pris: "500 kr"
+      - varighed: "85 minutter"
+        pris: "750 kr"
+      - varighed: "115 minutter"
+        pris: "1.000 kr"
+  - titel: Fodmassage
+    beskrivelse: Målrettet massage af fødder og underben, som mange oplever virker langt op i kroppen.
+    priser:
+      - varighed: "30 minutter"
+        pris: "250 kr"
+      - varighed: "55 minutter"
+        pris: "400 kr"
+  - titel: Olie- og afslapningsmassage
+    beskrivelse: Blid massage med varm olie, til dig der har brug for at falde helt ned i tempo.
+    priser:
+      - varighed: "30 minutter"
+        pris: "280 kr"
+      - varighed: "55 minutter"
+        pris: "450 kr"
+      - varighed: "85 minutter"
+        pris: "699 kr"
+      - varighed: "115 minutter"
+        pris: "899 kr"
+  - titel: Ryg, nakke og skuldre
+    beskrivelse: Fokuseret behandling af de områder, der oftest strammer op af stillesiddende arbejde.
+    priser:
+      - varighed: "30 minutter"
+        pris: "275 kr"
+      - varighed: "45 minutter"
+        pris: "375 kr"

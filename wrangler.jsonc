@@ -1,0 +1,24 @@
+// Cloudflare — konfiguration for Mun Wellness Massage ("Thai mode"-variant)
+//
+// Dette er en visuel duplikat af /MunWellness — samme indhold/fakta, men fuld
+// "gå all-in på hendes eget skiltemateriale"-stil (solnedgangs-gradient,
+// script-logo, guld-ornamentik). Separat projektnavn, så den ikke kolliderer
+// med hovedsitet ved deploy.
+//
+// Bruger samme virkende Workers-static-assets-skema som de andre kundesites
+// ("build"/"assets" i stedet for det ældre "pages_build_output_dir", som gav en
+// misvisende "Authentication error [code: 10000]" pga. token-scope).
+//
+// "name" SKAL matche det faktiske projektnavn i Cloudflare-dashboardet (Workers & Pages),
+// som normalt navngives efter GitHub-repoet. Bekræft/ret ved første deploy.
+{
+  "name": "munwellnessmassage-thai",
+  "compatibility_date": "2026-06-19",
+  "build": {
+    "command": "chmod a+x build.sh && ./build.sh"
+  },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

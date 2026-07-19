@@ -1,0 +1,62 @@
+baseURL = "https://munwellnessmassage.dk/"
+locale = "da-DK"
+title = "Mun Wellness Massage"
+timeZone = "Europe/Copenhagen"
+
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss", "section"]
+
+[params]
+  beskrivelse = "Mun Wellness Massage tilbyder traditionel thaimassage og velvære i Horsens. Book en tid hos Chatuphon Kaison på Sønderbrogade 73."
+  ejer = "Chatuphon Kaison"
+  telefon = "51 41 64 15"
+  telefonLink = "+4551416415"
+  email = "chatupsonkaison1978@gmail.com"
+  adresse = "Sønderbrogade 73, kl. tv"
+  postnr = "8700"
+  by = "Horsens"
+  postnrBy = "8700 Horsens"
+  cvr = "34 24 97 17"
+  etableret = "2025"
+  aabenMandagFredag = "09.00-18.00"
+  aabenLoerdag = "09.00-17.00"
+  aabenSoendag = "Lukket"
+
+[[menus.main]]
+  name = "Forside"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  name = "Behandlinger"
+  pageRef = "/behandlinger"
+  weight = 20
+
+[[menus.main]]
+  name = "Om os"
+  pageRef = "/om-os"
+  weight = 30
+
+[[menus.main]]
+  name = "Kontakt"
+  pageRef = "/kontakt"
+  weight = 40
+  [menus.main.params]
+    cta = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[minify.tdewolff.html]
+  keepQuotes = true
+
+[imaging]
+  quality = 82
+  resampleFilter = "Lanczos"
+
+[sitemap]
+  changefreq = "monthly"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

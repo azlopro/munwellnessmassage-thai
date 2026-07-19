@@ -1,0 +1,14 @@
+{{- /* Spa-menukort: alle behandlinger fra data/behandlinger.yaml med prikkede prislinjer */ -}}
+<div class="menu-liste">
+  {{ range site.Data.behandlinger.liste }}
+  <div class="menu-punkt">
+    <h3>{{ .titel }}</h3>
+    <p>{{ .beskrivelse }}</p>
+    <ul class="priser">
+      {{ range .priser }}
+      <li><span class="varighed">{{ .varighed }}</span><span class="udfyld" aria-hidden="true"></span><span class="pris">{{ .pris }}</span></li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+</div>

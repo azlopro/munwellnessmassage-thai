@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ partial "side-hoved.html" (dict "page" . "farve" "var(--papir)") }}
+
+<section>
+  <div class="wrap">
+    {{ partial "kontakt-grid.html" . }}
+  </div>
+</section>
+{{ end }}

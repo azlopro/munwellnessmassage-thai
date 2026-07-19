@@ -1,0 +1,14 @@
+<section class="ring-band">
+  {{ partial "boelge.html" (dict "farve" "var(--guld)" "pos" "top") }}
+  <div class="wrap">
+    <h2>Klar til en pause fra hverdagen?</h2>
+    <p>Ring eller skriv, så aftaler vi en tid.</p>
+    <div class="knapper">
+      {{ if site.Params.telefon }}
+      <a class="btn" href="tel:{{ site.Params.telefonLink }}">Ring {{ site.Params.telefon }}</a>
+      {{ else }}
+      <a class="btn" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Se kontaktoplysninger</a>
+      {{ end }}
+    </div>
+  </div>
+</section>

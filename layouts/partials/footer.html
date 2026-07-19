@@ -1,0 +1,25 @@
+<footer>
+  <div class="wrap">
+    <div>
+      {{ with resources.Get "billeder/logo.png" }}{{ with .Resize "x90" }}<img class="badge" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Mun Wellness Massage">{{ end }}{{ end }}
+      <p>{{ site.Params.adresse }} · {{ site.Params.postnrBy }}<br>
+      {{ if site.Params.telefon }}Telefon: <a href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a><br>{{ else }}<span class="mangler">Telefonnummer tilføjes</span><br>{{ end }}
+      {{ if site.Params.email }}E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ else }}<span class="mangler">E-mail tilføjes</span>{{ end }}</p>
+    </div>
+    <div>
+      <h4>Genveje</h4>
+      <p>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a><br>{{ end }}<a href="{{ (site.GetPage "/persondatapolitik").RelPermalink }}">Persondatapolitik</a></p>
+    </div>
+    <div>
+      <h4>Åbningstider</h4>
+      <p>Man-fre: {{ site.Params.aabenMandagFredag }}<br>
+      Lør: {{ site.Params.aabenLoerdag }}<br>
+      Søn: {{ site.Params.aabenSoendag }}</p>
+      <p style="font-size:13px;opacity:.85">CVR-nr.: {{ site.Params.cvr }}<br>Indehaver: {{ site.Params.ejer }}</p>
+    </div>
+    <div class="footer-bund">
+      <span>© {{ site.Params.etableret }}–{{ now.Year }} Mun Wellness Massage · CVR-nr.: {{ site.Params.cvr }}</span>
+      <a href="#top">Til toppen ↑</a>
+    </div>
+  </div>
+</footer>
