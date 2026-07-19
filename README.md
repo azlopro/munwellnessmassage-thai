@@ -26,7 +26,7 @@ afvige.
 - **Priser og varighed** på behandlinger (`data/behandlinger.yaml`) — er IKKE Chatuphons rigtige priser. De er kopieret/tilpasset fra meekhun.dk's faktiske prisstruktur (en sammenlignelig thaimassage-klinik) på Christians eksplicitte instruks, som pladsholder til mødet ("bare lav nogle eller kopier for nu, den tager vi sammen med hende imorgen"). **Ret dem til de rigtige tal umiddelbart efter mødet, før sitet går live.**
 - **Betaling** — MobilePay/kontant/kort? Nævn det på sitet, når det er afklaret.
 - **E-mail** — der vises hendes private gmail nu. Se AFTALE i `marketing/kunder/munwellness/` — der er lagt op til professionel mail via Google Workspace.
-- **Egne billeder** — hero er et Pexels-foto. Hent hendes rigtige fotos (evt. fra Facebook-siden) og læg dem i `assets/billeder/`.
+- **Egne billeder** — nu 2 rigtige fotos af briksen (`behandlingsrum.jpg` fra Christian, `briks-facebook.jpg` hentet via Facebooks crawler-preview). Ingen Pexels-billeder tilbage på sitet. Flere billeder kræver enten at hun sender dem, eller at nogen henter dem manuelt fra Facebook-appen.
 - **Gavekort** — tilbyder hun det? I så fald oplagt at nævne på behandlingssiden.
 - **Stempel-/loyalitetskort** — bagsiden af visitkortet har et gitter med 9 tomme guld-ovaler, ligner et fysisk stempelkort (fx "9 stempler = gratis behandling"). Spørg hende om det stadig er aktivt, og hvad reglerne præcis er, før det evt. nævnes på sitet — gæt ikke på antal/præmie.
 - **"Book online"** — dørskiltet nævner "Book online", men henviser ikke til nogen synlig platform/URL. Spørg hvilket system (hvis noget) hun bruger, og om der skal linkes til det fra sitet.
