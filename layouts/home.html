@@ -1,8 +1,8 @@
 {{ define "main" }}
 
 <section class="hero">
-  {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}
-  {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}
+  {{ with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
+  {{ with resources.Get "billeder/blomst-orkide.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
   <div class="wrap">
     {{ with resources.Get "billeder/logo.png" }}<img class="hero-logo" src="{{ .RelPermalink }}" alt="Mun Wellness Massage">{{ end }}
     <p class="eyebrow">Mun Wellness Massage</p>
