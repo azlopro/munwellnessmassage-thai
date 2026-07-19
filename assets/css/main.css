@@ -97,15 +97,15 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2
 .hero-logo{width:clamp(220px,34vw,360px);height:auto;display:block;margin:0 auto 26px;filter:drop-shadow(0 4px 16px rgba(0,0,0,.28))}
 .hero-blomst{position:absolute;width:120px;height:auto;opacity:.92;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15))}
 .hero-blomst-1{top:5%;left:3%;transform:rotate(-14deg)}
-.hero-blomst-2{top:7%;right:4%;transform:rotate(16deg) scaleX(-1)}
+.hero-blomst-2{top:5%;right:3%;transform:rotate(14deg) scaleX(-1)}
 @media (max-width:640px){.hero-blomst{width:66px}}
 
 /* ── Blomster-accenter (samme hvide frangipani flere steder) ─ */
 .blomst-accent{position:absolute;height:auto;opacity:.9;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15));pointer-events:none}
 .blomst-sh-1{width:72px;top:10%;left:4%;transform:rotate(-12deg)}
-.blomst-sh-2{width:72px;top:12%;right:5%;transform:rotate(14deg) scaleX(-1)}
+.blomst-sh-2{width:72px;top:10%;right:4%;transform:rotate(12deg) scaleX(-1)}
 .blomst-bb-1{width:96px;top:8%;left:5%;transform:rotate(-10deg)}
-.blomst-bb-2{width:96px;bottom:8%;right:6%;transform:rotate(12deg) scaleX(-1)}
+.blomst-bb-2{width:96px;bottom:8%;right:5%;transform:rotate(10deg) scaleX(-1)}
 @media (max-width:640px){
   .blomst-sh-1,.blomst-sh-2{width:42px}
   .blomst-bb-1,.blomst-bb-2{width:52px}
