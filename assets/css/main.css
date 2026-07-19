@@ -32,6 +32,7 @@
   --magenta-glas:rgba(255,255,255,.06);
   --oranje:#F2994A;
   --blaa:#202F72;
+  --blaa-dyb:#131C4A;
   --blaa-lys:#374A94;
   --guld:#E0A82E;
   --guld-lys:#F2C230;
@@ -70,7 +71,7 @@ picture{display:block}
 .skip:focus{left:0}
 
 /* ── Top-linje ─────────────────────────────── */
-.topline{background:var(--blaa);color:var(--creme);font-size:14px;letter-spacing:.03em}
+.topline{background:var(--blaa-dyb);color:var(--creme);font-size:14px;letter-spacing:.03em}
 .topline .wrap{display:flex;justify-content:space-between;gap:6px 16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
 @media (max-width:600px){.topline .wrap{justify-content:center;text-align:center}}
 .topline a{color:var(--creme);text-decoration:none;font-weight:600}
