@@ -4,11 +4,10 @@
   {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}
   {{ with resources.Get "billeder/blomst.svg" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}
   <div class="wrap">
-    {{ with resources.Get "billeder/ornament-guld.svg" }}<img class="hero-ornament" src="{{ .RelPermalink }}" alt="">{{ end }}
-    <p class="script-navn">Mun wellness</p>
-    <p class="eyebrow">Thai massage · Horsens</p>
-    <h1>Find hjem til <em>roen.</em></h1>
-    <p class="lead">Traditionel thaimassage og velvære på Sønderbrogade, midt i byen.</p>
+    {{ with resources.Get "billeder/logo.png" }}<img class="hero-logo" src="{{ .RelPermalink }}" alt="Mun Wellness Massage">{{ end }}
+    <p class="eyebrow">Mun Wellness Massage</p>
+    <h1>Thaimassage &amp; wellness i <em>Horsens</em></h1>
+    <p class="lead">Find hjem til roen. Traditionel thaimassage og velvære på Sønderbrogade, midt i byen.</p>
     <div class="knapper">
       {{ if site.Params.telefon }}
       <a class="btn" href="tel:{{ site.Params.telefonLink }}">Ring {{ site.Params.telefon }}</a>

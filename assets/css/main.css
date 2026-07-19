@@ -2,10 +2,10 @@
    Mun Wellness Massage — main.css ("Thai mode"-variant)
    Koncept: fuld gengivelse af hendes eget skiltemateriale —
    solnedgangs-gradient (magenta → orange → guld), guld temple-
-   ornamentik, hvide blomster, script-logotype. Ikke en dæmpet
-   fortolkning; går "all in" på farverne fra dørskiltet og kortet.
-   Skrift: Alex Brush (script/logotype) · Playfair Display
-   (overskrifter) · Inter (brødtekst)
+   ornamentik, hvide blomster, hendes rigtige logo i heroen. Ikke en
+   dæmpet fortolkning; går "all in" på farverne fra dørskiltet og
+   kortet.
+   Skrift: Playfair Display (overskrifter) · Inter (brødtekst)
    ══════════════════════════════════════════ */
 
 @font-face{
@@ -19,10 +19,6 @@
 @font-face{
   font-family:'Playfair';font-style:italic;font-weight:500;font-display:swap;
   src:url('/fonts/playfair-italic.woff2') format('woff2');
-}
-@font-face{
-  font-family:'Alex Brush';font-style:normal;font-weight:400;font-display:swap;
-  src:url('/fonts/alexbrush.woff2') format('woff2');
 }
 
 :root{
@@ -43,7 +39,7 @@
   --dis:#6B5F68;
   --linje:#E8DBCE;
   --maxw:1140px;
-  --solnedgang:linear-gradient(172deg,var(--magenta) 0%,var(--magenta-lys) 12%,var(--oranje) 26%,var(--guld-lys) 48%,var(--guld-lys) 100%);
+  --solnedgang:linear-gradient(135deg,var(--magenta) 0%,var(--magenta-lys) 32%,var(--oranje) 66%,var(--guld-lys) 100%);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -98,8 +94,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2
 /* ── Hero: solnedgangs-gradient ligesom skiltet ─ */
 .hero{position:relative;background:var(--solnedgang);color:var(--creme);overflow:hidden;padding:120px 0 150px;text-align:center}
 .hero .wrap{position:relative;z-index:1;max-width:660px;margin:0 auto}
-.hero-ornament{width:min(220px,50vw);height:auto;display:block;margin:0 auto 10px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.2))}
-.script-navn{font-family:'Alex Brush',cursive;font-size:clamp(52px,10vw,100px);line-height:1;color:var(--magenta-lys);margin:0 0 6px;-webkit-text-stroke:2px #fff;paint-order:stroke fill;text-shadow:0 3px 10px rgba(0,0,0,.18)}
+.hero-logo{width:clamp(220px,34vw,360px);height:auto;display:block;margin:0 auto 26px;filter:drop-shadow(0 4px 16px rgba(0,0,0,.28))}
 .hero-blomst{position:absolute;width:120px;height:auto;opacity:.92;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15))}
 .hero-blomst-1{top:5%;left:3%;transform:rotate(-14deg)}
 .hero-blomst-2{top:7%;right:4%;transform:rotate(16deg) scaleX(-1)}
