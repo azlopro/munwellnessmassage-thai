@@ -43,7 +43,7 @@
   --dis:#6B5F68;
   --linje:#E8DBCE;
   --maxw:1140px;
-  --solnedgang:linear-gradient(135deg,var(--magenta) 0%,var(--magenta-lys) 32%,var(--oranje) 66%,var(--guld-lys) 100%);
+  --solnedgang:linear-gradient(172deg,var(--magenta) 0%,var(--magenta-lys) 12%,var(--oranje) 26%,var(--guld-lys) 48%,var(--guld-lys) 100%);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -59,7 +59,8 @@ body{
   font-size:18px;
 }
 h1,h2,h3{font-family:'Playfair',Georgia,serif;font-weight:500;line-height:1.12;color:var(--magenta);text-wrap:balance}
-h1 em,h2 em,.hero h1 em{font-style:italic;color:var(--guld)}
+h1 em,h2 em{font-style:italic;color:var(--guld)}
+.hero h1 em{font-style:italic;color:#fff;-webkit-text-stroke:1px var(--magenta-lys);paint-order:stroke fill}
 a{color:var(--blaa);transition:color .2s ease}
 a:hover{color:var(--magenta)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--guld);outline-offset:3px;border-radius:2px}
@@ -98,7 +99,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2
 .hero{position:relative;background:var(--solnedgang);color:var(--creme);overflow:hidden;padding:120px 0 150px;text-align:center}
 .hero .wrap{position:relative;z-index:1;max-width:660px;margin:0 auto}
 .hero-ornament{width:min(220px,50vw);height:auto;display:block;margin:0 auto 10px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.2))}
-.script-navn{font-family:'Alex Brush',cursive;font-size:clamp(52px,10vw,100px);line-height:1;color:#fff;margin:0 0 6px;text-shadow:1px 3px 8px rgba(0,0,0,.22)}
+.script-navn{font-family:'Alex Brush',cursive;font-size:clamp(52px,10vw,100px);line-height:1;color:var(--magenta-lys);margin:0 0 6px;-webkit-text-stroke:2px #fff;paint-order:stroke fill;text-shadow:0 3px 10px rgba(0,0,0,.18)}
 .hero-blomst{position:absolute;width:120px;height:auto;opacity:.92;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15))}
 .hero-blomst-1{top:5%;left:3%;transform:rotate(-14deg)}
 .hero-blomst-2{top:7%;right:4%;transform:rotate(16deg) scaleX(-1)}
