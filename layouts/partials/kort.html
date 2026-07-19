@@ -1,0 +1,8 @@
+{{- /* Indlejret Google Maps-kort. Ren embed uden tredjeparts-tracking-links. */ -}}
+<div class="kort-indlejret">
+  <iframe
+    src="https://maps.google.com/maps?width=600&height=400&hl=da&q={{ site.Params.adresse | urlquery }},+{{ site.Params.postnrBy | urlquery }}&t=k&z=15&ie=UTF8&iwloc=B&output=embed"
+    title="Kort over {{ site.Title }}, {{ site.Params.adresse }}"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
