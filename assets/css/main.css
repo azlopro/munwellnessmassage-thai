@@ -153,7 +153,7 @@ h2.sektion-titel{font-size:clamp(28px,3.6vw,40px);margin-bottom:16px;text-align:
 .boelge{position:absolute;left:0;right:0;line-height:0;pointer-events:none;z-index:2}
 .boelge svg{display:block;width:100%;height:44px}
 .boelge-bund{bottom:0}
-.boelge-top{top:-43px;transform:scaleY(-1)}
+.boelge-top{top:-44px}
 
 /* ── Citat-bånd (ét samlet bånd, ikke to kasser) */
 .citat-baand{background:var(--blaa);color:var(--creme);padding:80px 0}
