@@ -1,6 +1,9 @@
 {{ define "main" }}
 
 <section class="hero">
+  <div class="hero-baggrund" aria-hidden="true">
+    {{ partial "billede.html" (dict "src" "briks-facebook.jpg" "alt" "" "loading" "eager" "sizes" "100vw" "widths" (slice 640 1000 1600 1920)) }}
+  </div>
   {{ with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-1" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
   {{ with resources.Get "billeder/blomst-frangipani.png" }}{{ with .Resize "500x" }}<img class="hero-blomst hero-blomst-2" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
   <div class="wrap">

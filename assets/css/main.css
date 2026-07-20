@@ -93,6 +93,9 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2
 
 /* ── Hero: solnedgangs-gradient ligesom skiltet ─ */
 .hero{position:relative;background:var(--solnedgang);color:var(--creme);overflow:hidden;padding:120px 0 150px;text-align:center}
+.hero-baggrund{position:absolute;inset:0;z-index:0;opacity:.16;mix-blend-mode:luminosity;pointer-events:none}
+.hero-baggrund picture,.hero-baggrund img{width:100%;height:100%}
+.hero-baggrund img{object-fit:cover;object-position:center 68%}
 .hero .wrap{position:relative;z-index:1;max-width:660px;margin:0 auto}
 .hero-logo{width:clamp(220px,34vw,360px);height:auto;display:block;margin:0 auto 26px;filter:drop-shadow(0 4px 16px rgba(0,0,0,.28))}
 .hero-blomst{position:absolute;width:120px;height:auto;opacity:.92;z-index:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.15))}
